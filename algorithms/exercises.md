@@ -1,6 +1,6 @@
 # Coding exercises
 
-For each problem, describe the simplest correct approach, explain what your improved solution keeps true, and dry-run it on a boundary case. Use Go and work in a plain editor when practising the classic interview format. Meta’s published guide gives roughly 40 minutes for two classic coding problems and places dynamic programming outside that format. Follow your recruiter’s guidance for your specific round. [Meta SWE Full Loop Interview Guide](https://d3no4ktch0fdq4.cloudfront.net/public/course/files/Meta_SWE_full_loop_guide.pdf)
+For each problem, describe the simplest correct approach, explain what your improved solution keeps true, and dry-run it on a boundary case. Use Go, Java, or another language you know well, and work in a plain editor when practising the classic interview format. Meta’s published guide gives roughly 40 minutes for two classic coding problems and places dynamic programming outside that format. Follow your recruiter’s guidance for your specific round. [Meta SWE Full Loop Interview Guide](https://d3no4ktch0fdq4.cloudfront.net/public/course/files/Meta_SWE_full_loop_guide.pdf)
 
 ## Arrays and strings
 

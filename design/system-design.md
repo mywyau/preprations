@@ -10,6 +10,8 @@ Start by naming the users and the two or three actions that must work. Turn broa
 4. **Draw both paths.** Trace a write and a read through the components. At each asynchronous handoff, state what happens next and what happens after failure.
 5. **Deep-dive.** Follow the largest bottleneck or hardest consistency rule. Compare viable choices using the actual workload. Name the failure, user-visible effect, detection signal, and recovery.
 
+[System design numbers and capacity estimation](capacity-estimation.md) covers the values worth remembering, which estimates to make, and how to turn them into design decisions.
+
 ## Worked design: a chronological following feed
 
 ### Requirements and scale
@@ -46,8 +48,8 @@ Start with read-time merging for a limited workload and benchmark how the read c
 
 ## Practice designs
 
-1. **Direct messaging.** Design text delivery and conversation history. Define message ordering within a conversation, offline catch-up, and the difference between sent, delivered, and read. How are client retries deduplicated after an acknowledgment is lost?
-2. **Media uploads.** Design resumable uploads followed by background thumbnail generation. Describe the metadata state machine, upload expiry, and what a client reads while processing is incomplete.
+1. **Direct messaging.** Design text delivery and conversation history. Define message ordering within a conversation, offline catch-up, and the difference between sent, delivered, and read. How are client retries deduplicated after an acknowledgment is lost? [Worked design](messaging.md)
+2. **Video uploads and playback.** Design resumable uploads followed by background encoding. Describe the metadata state machine, upload expiry, and what a client reads while processing is incomplete. [Worked design](video-pipeline.md)
 3. **Notifications.** Serve in-app and push delivery with per-user preferences. Explain preference changes, provider failures, priority classes, and duplicate suppression.
 
 ## Quick revision

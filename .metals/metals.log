@@ -1,0 +1,36 @@
+2026.12.14 20:10:11 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.12.14 20:10:11 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:11 WARN  no build tool detected in workspace '/Users/michael.yau/study_prep/preprations'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.12.14 20:10:11 WARN  Build server is not auto-connectable.
+2026.12.14 20:10:11 WARN  no build target for: /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java
+Dec 14, 2026 8:10:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+Dec 14, 2026 8:10:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6
+2026.12.14 20:10:11 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:11 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:11 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:11 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:12 WARN  no build target for: /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java
+2026.12.14 20:10:12 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:12 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:14 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:14 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:14 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:14 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:17 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:18 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:19 WARN  no build target for: /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java
+2026.12.14 20:10:19 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:18 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:19 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:19 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:20 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:20 WARN  no build target for: /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java
+2026.12.14 20:10:20 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:22 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:22 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:23 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:23 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.
+2026.12.14 20:10:23 WARN  no build target for: /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java
+2026.12.14 20:10:23 INFO  no build target found for /Users/michael.yau/study_prep/preprations/algorithms/java/AlgorithmExamples.java. Using fallback presentation compiler.

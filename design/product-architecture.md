@@ -6,6 +6,8 @@ Identify the actor, the user action, the screen state before and after it, and w
 
 For each endpoint, define caller identity, input validation, response shape, error handling, read consistency, and repeat-request behaviour. Use status codes consistently. `401` is for missing or invalid authentication, `403` is for a request the authenticated caller is forbidden to make, and `404` may be useful when the existence of the resource is itself private. A client-supplied object ID is a reference. The server still decides whether the caller can operate on that object. [HTTP Semantics, RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html)
 
+The [API design chapter](api-design.md) works through a full task API with requests, response bodies, error codes, and concurrent edits.
+
 ## Worked design: private saved posts on mobile and web
 
 **Scope.** An authenticated viewer saves or removes a visible post, and browses their saved list. The list is private, newest first, and shared across the viewer’s authenticated devices. If a post is removed or the viewer loses access to it, it should disappear on subsequent reads once the access change is acknowledged. Collection folders can come later.

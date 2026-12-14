@@ -8,6 +8,8 @@ Normalising stores each fact in a single authoritative place. An order row can h
 
 Relational databases are a strong default when your data has constraints and updates span multiple rows. A key-value store can be a good fit for direct lookups under a known key, and an object store fits large blobs such as images or videos. A search index can serve text and relevance queries as a derived representation. For each store, identify the queries it serves, the guarantees you rely on, and how data is rebuilt or repaired. [PostgreSQL tutorial](https://www.postgresql.org/docs/current/tutorial.html)
 
+[Database design and data modelling](data-modelling.md) applies these ideas to three worked schemas and shows how the choices affect the queries, constraints, and derived data.
+
 ## Indexes and pagination
 
 An index trades storage and write work for faster queries. A B-tree maintains ordered keys and can serve equality, range, and ordered scans. The order of columns in a composite index influences which access patterns are efficient. Start from a concrete query, then check the actual plan with `EXPLAIN`. A planner may choose a sequential scan when a query reads a large part of the table. A join can multiply result rows, and a predicate in `WHERE` on the nullable side of a `LEFT JOIN` can drop the rows that would otherwise have been preserved. [PostgreSQL, Introduction to indexes](https://www.postgresql.org/docs/current/indexes-intro.html)

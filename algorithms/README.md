@@ -10,6 +10,8 @@ Describe a straightforward correct solution first. Name the work it repeats, the
 
 Worst-case complexity describes the largest cost for inputs of a given size. Amortised complexity averages the cost across a sequence of operations, even when individual operations vary. Appending to a growing slice is a common amortised constant-time example. The occasional allocation and copy costs linear time in the number of existing elements. Auxiliary space counts temporary structures and recursive frames. State separately when you are excluding the returned output.
 
+[Big O and complexity analysis](complexity.md) derives these bounds step by step, and the [Big O exercises](complexity-exercises.md) let you practise on unfamiliar examples.
+
 | Structure | Typical cost | When to reach for it |
 | --- | --- | --- |
 | Slice | Index `O(1)`, scan `O(n)`, middle insert `O(n)` | Contiguous data, stacks, and ordered inputs |
@@ -41,9 +43,11 @@ In Go, `s[i:j]` shares the underlying array with `s`. A subsequent `append` may 
 
 **Backtracking.** Enumerate partial choices recursively, prune impossible branches, and restore mutable state on return. To collect a slice used as a mutable path, copy it before storing the result. Otherwise, later recursion can overwrite previously stored answers. State the output cost explicitly. Listing every subset of `n` distinct elements can take `Θ(n × 2ⁿ)` when copying the contents of all subsets.
 
-## Worked examples in Go
+## Worked examples in Go and Java
 
-[examples.go](examples.go) runs three patterns. For the prefix-sum example `2, -1, 2, 1` with target `3`, the cumulative sums including the empty prefix are `0, 2, 1, 3, 4`. At prefix `3`, the earlier `0` identifies `[2, -1, 2]`. At prefix `4`, the earlier `1` identifies `[2, 1]`. The hash map stores how many times each previous sum occurred, so repeated sums count the appropriate number of starting positions. The scan takes expected `O(n)` time and `O(n)` auxiliary space.
+The [Go](examples.go) and [Java](java/AlgorithmExamples.java) demos use the same inputs. Java’s prefix-sum counter uses a `HashMap<Long, Long>`, and its BFS uses an `ArrayDeque<Integer>` as a first-in, first-out queue.
+
+For the prefix-sum example `2, -1, 2, 1` with target `3`, the cumulative sums including the empty prefix are `0, 2, 1, 3, 4`. At prefix `3`, the earlier `0` identifies `[2, -1, 2]`. At prefix `4`, the earlier `1` identifies `[2, 1]`. The hash map stores how many times each previous sum occurred, so repeated sums count the appropriate number of starting positions. The scan takes expected `O(n)` time and `O(n)` auxiliary space.
 
 The lower-bound example searches `[1, 3, 3, 7]` for `3` and lands at index `1`. The BFS example uses two paths from node `0` to node `3`. Walking a path takes two hops either way, and marking on enqueue adds node `3` to the queue exactly once.
 
@@ -69,3 +73,4 @@ The lower-bound example searches `[1, 3, 3, 7]` for `3` and lands at index `1`. 
 - Strengthen runtime analysis, hashing, heaps, and graph traversal with lectures 2–4, 8–10, and 13–15. [MIT 6.006 lecture notes](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/pages/lecture-notes/)
 - Compare array-based and linked lists, hash tables, binary heaps, and graph representations. [Open Data Structures](https://opendatastructures.org/)
 - Apply the patterns and review your reasoning. [Coding exercises](exercises.md)
+- Extend the toolkit with more decision patterns and Go examples. [More algorithms and when to use them](additional-patterns.md)
