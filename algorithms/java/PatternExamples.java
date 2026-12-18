@@ -73,7 +73,7 @@ public final class PatternExamples {
     }
 
     public static void main(String[] args) {
-        int[] values = {7, 1, 9, 7, 2, 8};
+        int[] values = { 7, 1, 9, 7, 2, 8 };
         System.out.println("three largest: " + Arrays.toString(topK(values, 3)));
         UnionFind sets = new UnionFind(4);
         sets.join(0, 1);
